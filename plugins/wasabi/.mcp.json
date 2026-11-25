@@ -2,11 +2,11 @@
   "mcpServers": {
     "studio": {
       "type": "http",
-      "url": "https://studio.${user_config.domain}/mcp"
+      "url": "https://${user_config.domain}/mcp/studio"
     },
     "runtime": {
       "type": "http",
-      "url": "https://app.${user_config.domain}/mcp"
+      "url": "https://${user_config.domain}/mcp/runtime"
     }
   }
 }

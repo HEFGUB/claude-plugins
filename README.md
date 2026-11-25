@@ -16,8 +16,8 @@ See [plugins/wasabi](plugins/wasabi/README.md) for signing in and what the
 plugin carries.
 
 In claude.ai or Claude Desktop you need no plugin: add the installation's
-servers as custom connectors, `https://studio.<domain>/mcp` and
-`https://app.<domain>/mcp`.
+servers as custom connectors, `https://<domain>/mcp/studio` and
+`https://<domain>/mcp/runtime`.
 
 The code is public so anyone can read and use it; it is not open source. See
 [LICENSE](LICENSE): use it unmodified, do not distribute changed copies.

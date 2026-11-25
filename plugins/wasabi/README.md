@@ -3,10 +3,10 @@
 Build and run business apps on wasabi from Claude Code. wasabi has one MCP
 server per platform app, and the plugin connects to two:
 
-- **Studio** (`https://studio.<domain>/mcp`): building an app, its artifacts,
+- **Studio** (`https://<domain>/mcp/studio`): building an app, its artifacts,
   workflows, decisions, integrations, reports and dashboards, compiled,
   published and released;
-- **Runtime** (`https://app.<domain>/mcp`): working in the released apps,
+- **Runtime** (`https://<domain>/mcp/runtime`): working in the released apps,
   starting and working cases, reading records.
 
 Each one signs you in with wasabi and acts in the one organization you choose,
@@ -24,9 +24,16 @@ every artifact write.
 ```
 
 It asks for one setting, your installation's domain (your wasabi administrator
-knows it): with `example.com`, the Studio is `studio.example.com` and the
-Runtime `app.example.com`. Change it later with `/plugin configure
+knows it, it is the address wasabi opens at): with `example.com`, the
+Studio's server is `https://example.com/mcp/studio` and the Runtime's
+`https://example.com/mcp/runtime`. Change it later with `/plugin configure
 wasabi@wasabi`.
+
+**Upgrading from 0.3.x**: the servers moved from `studio.<domain>/mcp` and
+`app.<domain>/mcp` to the paths above, with the whole installation, which now
+answers at its domain alone. Authenticate both servers once more after the
+update (`/mcp`, the server, authenticate); the old sign-ins were for the old
+addresses.
 
 ## Sign in
 
@@ -45,7 +52,8 @@ authentication, then authenticate and choose the other one.
   for a builder, the Runtime for anyone working cases).
 - The installation's license must include the app's module: `mcp.studio`,
   `mcp.runtime`.
-- Revoking the connection in the auth app's Organización page, or losing
+- Revoking the connection in Administración, Organización
+  (`https://<domain>/admin`), or losing
   either permission, disconnects Claude at its next call.
 
 ## What it carries
