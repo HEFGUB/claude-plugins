@@ -74,6 +74,6 @@ Bun.stdin
   .json()
   .then(report)
   .catch((error: unknown) => {
-    console.error(`wasabi diagnostics hook: ${String(error)}`);
+    console.error(`bizagra diagnostics hook: ${String(error)}`);
     process.exit(1);
   });

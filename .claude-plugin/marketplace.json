@@ -1,14 +1,14 @@
 {
-  "name": "wasabi",
-  "description": "Claude Code plugins for wasabi: build business apps in the Studio and work cases in the Runtime.",
+  "name": "bizagra",
+  "description": "Claude Code plugins for bizagra: build business apps in the Studio and work cases in the Runtime.",
   "owner": {
-    "name": "wasabi"
+    "name": "bizagra"
   },
   "plugins": [
     {
-      "name": "wasabi",
-      "source": "./plugins/wasabi",
-      "description": "Build and run business apps on wasabi from Claude Code: sign in with wasabi, pick an organization, and build forms, workflows, decisions, integrations, reports and dashboards."
+      "name": "bizagra",
+      "source": "./plugins/bizagra",
+      "description": "Build and run business apps on bizagra from Claude Code: sign in with bizagra, pick an organization, and build forms, workflows, decisions, integrations, reports and dashboards."
     }
   ]
 }

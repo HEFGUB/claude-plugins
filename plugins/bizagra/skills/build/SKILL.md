@@ -1,11 +1,11 @@
 ---
 name: build
-description: Build or change a business app on wasabi through the wasabi Studio and Runtime MCP servers - forms and catalogs (artifacts), workflows, decisions, integrations, reports, dashboards - and prove it runs by simulating it and running one real case. Use whenever the user wants to create, edit, fix, publish or test something in their wasabi organization.
+description: Build or change a business app on bizagra through the bizagra Studio and Runtime MCP servers - forms and catalogs (artifacts), workflows, decisions, integrations, reports, dashboards - and prove it runs by simulating it and running one real case. Use whenever the user wants to create, edit, fix, publish or test something in their bizagra organization.
 ---
 
-# Building on wasabi
+# Building on bizagra
 
-wasabi has one MCP server per app, each signed in on its own: the **Studio**
+bizagra has one MCP server per app, each signed in on its own: the **Studio**
 (`studio` server: building) and the **Runtime** (`runtime` server: running
 cases, tasks, records). Each acts in ONE organization, the one the person
 granted, as them, with their profiles. Run `whoami` on both first; if they
