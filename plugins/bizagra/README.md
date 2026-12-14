@@ -29,22 +29,6 @@ Studio's server is `https://example.com/mcp/studio` and the Runtime's
 `https://example.com/mcp/runtime`. Change it later with `/plugin configure
 bizagra@bizagra`.
 
-## Moving from the former plugin
-
-The plugin and its marketplace were called `wasabi` until 0.5.0. There is no
-alias: Claude Code sees `bizagra` as a new plugin, so the old one is removed
-and the new one installed, configured and signed in from scratch.
-
-1. `/plugin marketplace remove wasabi` (this removes the old plugin with it).
-2. `/plugin marketplace add HEFGUB/claude-plugins`
-3. `/plugin install bizagra@bizagra`
-4. Enter your installation's domain again when it asks.
-5. Sign in again on both servers: `/mcp`, `plugin:bizagra:studio`,
-   authenticate; then the same for `plugin:bizagra:runtime`.
-6. Permission rules in your Claude Code settings that name
-   `mcp__plugin_wasabi_*` tools now need `mcp__plugin_bizagra_*`; the skills
-   are `/bizagra:build` and `/bizagra:status`.
-
 ## Sign in
 
 Run `/mcp`, choose `plugin:bizagra:studio` (then `plugin:bizagra:runtime`) and

@@ -12,10 +12,6 @@ choose.
 
 It needs [Bun](https://bun.sh) on your machine for its compile check.
 
-Coming from the plugin's former name, `wasabi`? See [Moving from the former
-plugin](plugins/bizagra/README.md#moving-from-the-former-plugin): it is
-removed and `bizagra` installed and signed in from scratch.
-
 See [plugins/bizagra](plugins/bizagra/README.md) for signing in and what the
 plugin carries.
 
